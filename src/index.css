@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* BizTrack TZ design system. Dark Blue / White / Gold. All colors HSL. */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Dark Blue */
+    --primary: 222 70% 18%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 222 70% 30%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    /* Gold */
+    --accent: 43 88% 52%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 222 47% 11%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 222 70% 30%;
+
+    --radius: 0.625rem;
+
+    --sidebar-background: 222 70% 12%;
+    --sidebar-foreground: 210 40% 96%;
+    --sidebar-primary: 43 88% 52%;
+    --sidebar-primary-foreground: 222 47% 11%;
+    --sidebar-accent: 222 60% 20%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 222 50% 18%;
+    --sidebar-ring: 43 88% 52%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(222 70% 18%), hsl(222 70% 30%));
+    --gradient-accent: linear-gradient(135deg, hsl(43 88% 52%), hsl(38 92% 50%));
+    --shadow-elegant: 0 10px 30px -10px hsl(222 70% 18% / 0.25);
+  }
+
+  .dark {
+    --background: 222 47% 6%;
+    --foreground: 210 40% 96%;
+
+    --card: 222 40% 10%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 222 40% 10%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 222 70% 55%;
+    --primary-foreground: 222 47% 6%;
+    --primary-glow: 222 70% 65%;
+
+    --secondary: 222 30% 16%;
+    --secondary-foreground: 210 40% 96%;
+
+    --muted: 222 30% 16%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 43 88% 58%;
+    --accent-foreground: 222 47% 6%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 210 40% 96%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 55%;
+    --warning-foreground: 222 47% 6%;
+
+    --border: 222 30% 18%;
+    --input: 222 30% 18%;
+    --ring: 222 70% 55%;
+
+    --sidebar-background: 222 50% 8%;
+    --sidebar-foreground: 210 40% 96%;
+    --sidebar-primary: 43 88% 58%;
+    --sidebar-primary-foreground: 222 47% 6%;
+    --sidebar-accent: 222 40% 14%;
+    --sidebar-accent-foreground: 210 40% 96%;
+    --sidebar-border: 222 40% 14%;
+    --sidebar-ring: 43 88% 58%;
+  }
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background text-foreground font-sans antialiased; }
+}

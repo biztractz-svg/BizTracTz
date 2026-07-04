@@ -1,0 +1,10 @@
+project_id = "mretfqfzcniifxyydbit"
+
+[functions.create-employee]
+verify_jwt = false
+
+[functions.admin-login]
+verify_jwt = false
+
+[functions.create-business]
+verify_jwt = false
